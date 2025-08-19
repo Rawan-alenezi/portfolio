@@ -1,0 +1,135 @@
+{
+  "site": {
+    "title": "Rawan Alenezi",
+    "tagline": "Architecture \u00b7 Ecology \u00b7 Fabrication",
+    "email": "rawanalenezi@gmail.com",
+    "location": "Los Angeles, CA",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/rawanalenezii"
+      }
+    ]
+  },
+  "hero": {
+    "headline": "Environmental design rooted in water, sediments, and bio\u2011materials.",
+    "subhead": "M.Arch \u2014 research & practice across Glen Canyon, the Colorado River, and climate\u2011responsive shading systems.",
+    "image": "assets/images/hero.svg",
+    "cta_primary": {
+      "label": "Selected Work",
+      "href": "#projects"
+    },
+    "cta_secondary": {
+      "label": "Research",
+      "href": "#research"
+    }
+  },
+  "sections": [
+    {
+      "type": "gallery",
+      "id": "projects",
+      "title": "Selected Work",
+      "intro": "Architecture, research, and fabrication.",
+      "filters": [
+        "All",
+        "Architecture",
+        "Research",
+        "Fabrication",
+        "Exhibition"
+      ],
+      "items": [
+        {
+          "title": "Ofrescas: Between Earth & Sky \u2014 U.S. Pavilion, Venice Biennale 2025 (DUST)",
+          "tags": [
+            "Exhibition",
+            "Research"
+          ],
+          "image": "assets/images/project-dust.svg",
+          "summary": "Installation for PORCH: An Architecture of Generosity \u2014 a sculptural study rooted in the borderlands and ecological cycles.",
+          "link": "https://dustarchitects.com/2025-venice-biennale-porch-d-u-s-t/#north",
+          "detail": {
+            "images": [
+              "assets/images/project-dust.svg"
+            ],
+            "text": "Topographic relief and offerings (cicada, turquoise, bones, berries, juniper) translated into architectural poetics of the Southwest."
+          }
+        },
+        {
+          "title": "The Soft Dam",
+          "tags": [
+            "Architecture",
+            "Research"
+          ],
+          "image": "assets/images/soft-dam.svg",
+          "summary": "Sediment\u2011driven river restoration for Glen Canyon and Lake Powell."
+        },
+        {
+          "title": "Yucca & Agave Fibers",
+          "tags": [
+            "Fabrication",
+            "Research"
+          ],
+          "image": "assets/images/yucca-agave.svg",
+          "summary": "Bio\u2011composite shading/enclosure systems for arid climates."
+        },
+        {
+          "title": "The Nest",
+          "tags": [
+            "Architecture"
+          ],
+          "image": "assets/images/the-nest.svg",
+          "summary": "Habitat\u2011supportive shading structures for desert microclimates."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "research",
+      "title": "Research \u2014 Independent Study",
+      "intro": "Topography \u00b7 Materials \u00b7 Form (Rhino/Grasshopper, GIS, erosion)",
+      "filters": [
+        "All",
+        "Topography",
+        "Materials",
+        "Form"
+      ],
+      "items": [
+        {
+          "title": "Independent Study Booklet",
+          "tags": [
+            "Topography",
+            "Materials",
+            "Form"
+          ],
+          "image": "assets/images/profile.svg",
+          "summary": "Generative design + GIS analysis for Lake Powell / Glen Canyon; sandstone mixes; erosion\u2011informed forms.",
+          "link": "#",
+          "detail": {
+            "images": [
+              "assets/images/profile.svg"
+            ],
+            "text": "DEM\u2192topo, water flow, hillshade, hybrid mixes, metaball/Catalan arches, landscape smoothing."
+          }
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "id": "about",
+      "title": "About",
+      "image": "assets/images/profile.svg",
+      "body": [
+        "Architectural designer from Kuwait, based in Los Angeles. Work at the intersection of environmental systems and material innovation.",
+        "Focus: Colorado River hydrology, sediment and dam impacts, bio\u2011based materials (yucca & agave), climate\u2011responsive shading systems.",
+        "Tools: Rhino/Grasshopper, ArcGIS/QGIS, fabrication workflows, erosion simulation."
+      ]
+    },
+    {
+      "type": "contact",
+      "id": "contact",
+      "title": "Contact",
+      "intro": "Collaborations, research, or studio chats \u2014 reach out.",
+      "provider": "netlify"
+    }
+  ]
+}
